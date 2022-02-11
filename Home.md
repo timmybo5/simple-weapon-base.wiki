@@ -3,7 +3,7 @@
 This is the place to look for any questions you might have about functionality and implementations.
 
 Topics:
-- Adding SWB to your gamemode
+- [[Adding SWB to your gamemode|Implementation]]
 - Attachments
   - Creation
   - Functionality
