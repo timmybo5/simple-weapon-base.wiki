@@ -8,7 +8,7 @@ Topics:
   - Creation
   - Functionality
 - Weapon Models
-  - [Porting](https://wiki.facepunch.com/sbox/Importing_Source_Weapons)
+  - [Creation](https://wiki.facepunch.com/sbox/Importing_Source_Weapons)
   - Separate hands
   - Animgraph
 
