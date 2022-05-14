@@ -4,13 +4,11 @@ This is the place to look for any questions you might have about functionality a
 
 Topics:
 - [[Adding SWB to your gamemode|Implementation]]
+- Weapons
 - Attachments
-  - Creation
-  - Functionality
+- Bullets
 - Weapon Models
   - [Creation](https://wiki.facepunch.com/sbox/Importing_Source_Weapons)
-  - Separate hands
-  - Animgraph
 
 \
 \
