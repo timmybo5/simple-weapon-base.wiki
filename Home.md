@@ -2,6 +2,8 @@
 
 This is the place to look for any questions you might have about functionality and implementations.
 
+[A version without the demo content can be found here.](https://github.com/timmybo5/swb-skeleton)
+
 Topics:
 - [[Adding SWB to your gamemode|Implementation]]
 - Weapons
