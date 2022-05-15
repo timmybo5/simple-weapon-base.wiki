@@ -1,28 +1,3 @@
-# Content Description
-* Attachments _(optional)_
-  * A few default attachments
-* Code
-  * deathmatch_dep _(optional)_
-    * Inventory
-    * Scoreboard
-    * Inventory
-  * swb_base **(required)**
-    * Core functionality
-  * swb_css, swb_explosives, swb_weapons _(optional)_
-    * Example weapons
-* Fonts _(optional)_
-  * UI fonts
-* Materials _(optional)_
-  * Used for customization and UI
-* Particles _(optional)_
-  * Used for the example weapons
-* Shaders _(optional)_
-  * Used for the example weapons and attachments
-* Sounds _(optional)_
-  * Used for the example weapons
-* Weapons _(optional)_
-  * Example weapons
-
 # Installing WIP
 
 Using the base into your own gamemode can be done by:
