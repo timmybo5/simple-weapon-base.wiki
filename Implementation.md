@@ -7,9 +7,11 @@ Using the base into your own gamemode can be done by:
 ```
 public Game()
 {
+  public DeathmatchHud UI;
+
   if ( IsServer )
     {
-      new DeathmatchHud();
+      UI = new DeathmatchHud();
     }
   }
 }
