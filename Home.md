@@ -6,7 +6,7 @@ This is the place to look for any questions you might have about functionality a
 
 Topics:
 - [[Adding SWB to your gamemode|Implementation]]
-- [[Adding custom ammo types|Extenstions]]
+- [[Adding custom ammo types|Extending]]
 - Weapons
   - Code
   - [Models](https://wiki.facepunch.com/sbox/Importing_Source_Weapons)
