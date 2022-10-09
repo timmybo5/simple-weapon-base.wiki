@@ -5,6 +5,8 @@ Using the base into your own gamemode can be done by:
    and calling the PlayerBase constructor on your player constructor `public MyPlayer() : base() {}` 
 3. If you want the Deathmatch HUD (scoreboard, inventory, killfeed) you'll need to initialize it in your game constructor 
 ```
+using Deathmatch.Hud;
+
 public Game()
 {
   public DeathmatchHud UI;
