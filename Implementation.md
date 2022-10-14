@@ -7,14 +7,16 @@ Using the base into your own gamemode can be done by:
 ```
 using Deathmatch.Hud;
 
-public Game()
+public partial class ExampleGame : Sandbox.Game
 {
-  public DeathmatchHud UI;
+    public DeathmatchHud UI;
 
-  if ( IsServer )
+    public ExampleGame()
     {
-      UI = new DeathmatchHud();
+        if (IsServer)
+        {
+            UI = new DeathmatchHud();
+        }
     }
-  }
 }
 ```
