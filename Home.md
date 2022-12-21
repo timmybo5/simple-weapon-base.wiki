@@ -11,7 +11,7 @@ Topics:
 - Weapons
   - Code
   - [Models](https://wiki.facepunch.com/sbox/Importing_Source_Weapons)
-- Attachments
+- [[Attachments|Attachments]]
 - Bullets
 
 \
