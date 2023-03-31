@@ -3,8 +3,8 @@
 Using the base into your own gamemode can be done by:
 1. Player
     * If you want to base your player on the demo player class with all animators and controllers setup then extend your player class with the 
-      `SWB_Player.PlayerBase` class and `SWB_Base.ISWBPlayer` interface.
-         * `MyPlayer : PlayerBase, ISWBPlayer`
+      `SWB_Player.PlayerBase` class.
+         * `MyPlayer : PlayerBase`
     * If you want to make your own player base compatible then you only need to implement the `SWB_Base.ISWBPlayer` interface.
          * `MyPlayer : ISWBPlayer`
 
