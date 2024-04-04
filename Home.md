@@ -20,3 +20,4 @@ _The wiki is a work in progress!_
 \
 \
 [[https://user-images.githubusercontent.com/4988198/153614209-0d635015-1ac5-40fa-a5ac-af63ce821629.png|height=64px]]
+![wiki_logo](https://github.com/timmybo5/simple-weapon-base/assets/4988198/23429502-2035-41df-88d8-bb8fb0ac02b0)
