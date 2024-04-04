@@ -6,13 +6,6 @@ This is the place to look for any questions you might have about functionality a
 
 Topics:
 - [[Adding SWB to your gamemode|Implementation]]
-- [[Configure Settings|Settings]]
-- [[Custom ammo types|Extending]]
-- Weapons
-  - Code
-  - [Models](https://wiki.facepunch.com/sbox/Importing_Source_Weapons)
-- [[Attachments|Attachments]]
-- Bullets
 
 \
 \
