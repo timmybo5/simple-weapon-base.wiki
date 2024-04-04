@@ -1,27 +1,31 @@
-# Installing WIP
+You can implement demo functionality by following the steps below.
 
-Using the base into your own gamemode can be done by:
-1. Player
-    * If you want to base your player on the demo player class with all animators and controllers setup then extend your player class with the 
-      `SWB_Player.PlayerBase` class.
-         * `MyPlayer : PlayerBase`
-    * If you want to make your own player base compatible then you only need to implement the `SWB_Base.ISWBPlayer` interface.
-         * `MyPlayer : ISWBPlayer`
+## Weapon
+To create a new weapon simply create a new gameobject and attach the `Weapon` component, after you are done editing save this as a prefab.
 
-2. If you want the demo HUD (scoreboard, inventory, killfeed) you'll need to initialize it in your game constructor 
+![image](https://github.com/timmybo5/simple-weapon-base/assets/4988198/813c1417-a7e4-49ac-acee-b3d07ff99e35)
+
+## Weapon Registry
+Before you can use weapons you need to register them, create a new gameobject in the scene root and attach the `WeaponRegistery` component
+Then add the created weapon gameobject to the `Weapon Prefabs` property.
+
+Once setup you can now use the following code to access the weapon to check its properties or clone it.
 ```
-using SWB_HUD;
-
-public partial class ExampleGame : Sandbox.Game
-{
-    public HUD UI;
-
-    public ExampleGame()
-    {
-        if (IsServer)
-        {
-            UI = new HUD();
-        }
-    }
-}
+var weaponRegistery = Scene.Components.GetInChildren<WeaponRegistry>();
+var weaponGO = weaponRegistery.Get( className );
+var weapon = weaponGO.Components.Get<Weapon>( true );
 ```
+
+![image](https://github.com/timmybo5/simple-weapon-base/assets/4988198/44bfcca8-c247-4de4-aa5c-2131872d59f9)
+
+## Player
+* If you want to base your player on the demo player class with all animators and controllers setup then extend your player class with the 
+  `SWB.Player.PlayerBase` class.
+	 * `MyPlayer : PlayerBase`
+* If you want to make your own player base compatible then you only need to implement the `SWB.Shared.IPlayerBase` interface.
+	 * `MyPlayer : IPlayerBase`
+
+## HUD
+If you want the demo HUD (scoreboard, inventory, killfeed) you'll need to add it to you player root panel, the provided PlayerBase does this with a property. 
+
+![image](https://github.com/timmybo5/simple-weapon-base/assets/4988198/6de1c549-5c5f-4ef0-a10a-5f99cc5a0c43)
