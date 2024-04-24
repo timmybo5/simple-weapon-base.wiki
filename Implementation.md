@@ -6,7 +6,7 @@ To create a new weapon simply create a new gameobject and attach the `Weapon` co
 ![image](https://github.com/timmybo5/simple-weapon-base/assets/4988198/813c1417-a7e4-49ac-acee-b3d07ff99e35)
 
 ## Weapon Registry
-Before you can use weapons you need to register them, create a new gameobject in the scene root and attach the `WeaponRegistery` component
+Before you can use weapons you need to register them, create a new gameobject in the scene root and attach the `WeaponRegistery` component.
 Then add the created weapon gameobject to the `Weapon Prefabs` property.
 
 Once setup you can now use the following code to access the weapon to check its properties or clone it.
@@ -26,6 +26,6 @@ var weapon = weaponGO.Components.Get<Weapon>( true );
 	 * `MyPlayer : IPlayerBase`
 
 ## HUD
-If you want the demo HUD (scoreboard, inventory, killfeed) you'll need to add it to you player root panel, the provided PlayerBase does this with a property. 
+If you want the demo HUD (scoreboard, inventory, killfeed) you'll need to add it to your player root panel, the provided PlayerBase does this with a property. 
 
 ![image](https://github.com/timmybo5/simple-weapon-base/assets/4988198/6de1c549-5c5f-4ef0-a10a-5f99cc5a0c43)
