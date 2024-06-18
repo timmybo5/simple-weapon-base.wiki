@@ -18,6 +18,11 @@ var weapon = weaponGO.Components.Get<Weapon>( true );
 
 ![image](https://github.com/timmybo5/simple-weapon-base/assets/4988198/44bfcca8-c247-4de4-aa5c-2131872d59f9)
 
+## Weapon Settings
+The base offers a few settings to easily customize, your scene is required to have a WeaponSettings component.
+
+![image](https://github.com/timmybo5/simple-weapon-base/assets/4988198/7991c8d6-aec5-4134-986f-a6f645c5adf0)
+
 ## Player
 * If you want to base your player on the demo player class with all animators and controllers setup then extend your player class with the 
   `SWB.Player.PlayerBase` class.
