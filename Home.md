@@ -6,6 +6,7 @@ This is the place to look for any questions you might have about functionality a
 
 Topics:
 - [[Adding SWB to your gamemode|Implementation]]
+- [[Attachments|Attachments]]
 
 \
 \
