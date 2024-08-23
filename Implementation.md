@@ -1,5 +1,11 @@
 You can implement demo functionality by following the steps below.
 
+## Modularity
+Almost all base parts are separable (swb_shared is always needed).
+* Weapons only: `swb_base` + `swb_shared`
+* Weapons with player controller: `swb_base` + `swb_player` + `swb_shared`
+* Weapons with player and demo HUD: `swb_base` + `swb_player` + `swb_hud` + `swb_shared`
+
 ## Weapon
 To create a new weapon simply create a new gameobject and attach the `Weapon` component, after you are done editing save this as a prefab.
 
