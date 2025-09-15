@@ -13,4 +13,4 @@ Topics:
 _The wiki is a work in progress!_
 \
 \
-[[https://i.imgur.com/7oot6E9.png|height=64px]]
+<img height="64" alt="wiki_logo_v2" src="https://github.com/user-attachments/assets/4764d7a2-9de6-4f5d-a389-74705a6d6fa7" />
